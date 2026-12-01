@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "name": "ui-ux-pro-max",
+      "title": "UI/UX Pro Max",
+      "path": "skills/ui-ux-pro-max",
+      "summary": "Searchable design references, accessible interaction patterns, layout and stack-specific implementation guidance.",
+      "requires": [
+        "Python 3 for local search"
+      ],
+      "status": "available"
+    }
+  ]
+}

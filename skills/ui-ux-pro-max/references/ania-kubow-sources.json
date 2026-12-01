@@ -1,0 +1,644 @@
+{
+  "scope": "Selected sources supporting curated guidance; automated observations, not independent implementation validation. No full continuous video review.",
+  "sources": [
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DWRQ9DWjLIW/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "CSS-based automatic light/dark theme adaptation using the user's system preference",
+          "visual_observations": [
+            "The reel uses a talking-head presentation with overlaid code screenshots and large emphasis text.",
+            "The code overlay appears to show `:root { color-scheme: light dark; }` and a `body` rule with `light-dark(...)` values.",
+            "The browser preview alternates between light and dark page states, and a macOS appearance/settings window is shown as a proof point.",
+            "The visual style is promotional/educational with callouts like 'use THIS', '2 lines', and 'save this'."
+          ],
+          "audio_visual_agreement": "Strong overall agreement: the spoken claims about automatic theme detection, avoiding JavaScript, and using CSS align with the visual code snippets and the OS appearance demo. One visible code token is partially obscured/low-resolution, so the exact body color value should be treated as approximate. The transcript's reference to 'May, 2024' is visually supported by 'Available since May 2020' on-screen? Not fully consistent; the visible text appears to say 'May 2020', so that portion is uncertain.",
+          "limitations": [
+            "Sampled visuals are 1 fps still frames, so this is not a continuous motion review.",
+            "The code overlay is partially obscured and some characters are not fully legible, so exact syntax should be verified independently.",
+            "The ASR transcript may contain errors; visible evidence suggests the speaker is demonstrating CSS theme adaptation, but some dates/timing claims are inconsistent or unclear.",
+            "The reel is promotional creator content; lesson extraction is limited to the demonstrated UI pattern and not any marketing claims."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DZm_leNMxif/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Using CSS accent-color to theme native form controls like checkboxes, radio buttons, range sliders, and progress bars",
+          "visual_observations": [
+            "The reel uses a talking-head presentation with large text overlays emphasizing 'one line' and 'change checkbox color'.",
+            "Multiple UI demo inserts show checkboxes in default and selected states, a themed form card, and a range slider/progress-style control with changed accent colors.",
+            "A code snippet overlay is visible showing `input { accent-color: hotpink; }`.",
+            "Some code overlays appear to mention JavaScript at first, but the visible demonstration and transcript indicate the actual technique is CSS `accent-color`.",
+            "The visuals are sampled frames from the reel and do not establish continuous motion or uninterrupted state changes."
+          ],
+          "audio_visual_agreement": {
+            "summary": "Mostly aligned. The audio and on-screen code both support the claim that `accent-color` changes native input colors. One transcript phrase says 'using JavaScript for some CSS,' which appears to be an imprecise or erroneous utterance; the visible code and demo indicate CSS, not JavaScript.",
+            "uncertain_tokens": [
+              "The transcript phrase 'using JavaScript for some CSS' seems incorrect relative to the visible CSS code.",
+              "The on-screen code is partially obscured in some frames, but the key property `accent-color` is clearly visible."
+            ]
+          },
+          "limitations": [
+            "Sampled visuals not continuous motion; the reel was reviewed from still frames at 1 fps, so animation, pointer actions, and interaction timing cannot be fully assessed.",
+            "As a public creator post, the content should be treated as untrusted evidence; only the demonstrated UI technique was extracted.",
+            "The ASR transcript may contain errors; code claims were cross-checked against visible code overlays and demo panels.",
+            "Browser support and cross-browser behavior for `accent-color` were not verified from the reel itself."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DZpsmatsfZp/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Using CSS `pointer-events: none` to let clicks pass through decorative overlays and prevent overlay layers from blocking interactive buttons",
+          "visual_observations": [
+            "The reel uses a talking-head presentation intercut with simple motion graphics and layered UI mockups.",
+            "The on-screen examples show a colorful pill-shaped CTA button with a decorative 'Special Offer' badge/overlay above it.",
+            "A diagram illustrates one layer sitting above another, with a downward arrow indicating click-through behavior.",
+            "A code frame shows the CSS declaration `pointer-events: none;` in a `div` selector."
+          ],
+          "audio_visual_agreement": "Strong agreement. The transcript explains that an overlay can block clicks and that `pointer-events: none` allows clicks to pass through to what is underneath; the visuals show the same problem and fix. The code shown matches the spoken explanation.",
+          "limitations": [
+            "sampled_visuals_not_continuous_motion: the review is based on 1 fps sampled frames and a transcript, not continuous motion analysis.",
+            "The creator content is educational and promotional in style; no separate product or service claims were evaluated beyond the demonstrated CSS technique.",
+            "The transcript may contain minor errors, but the visible code and demonstrations support the main claim.",
+            "This is a short-form reel, so edge cases and browser compatibility details are not covered in the source material."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DZxfWbVM8a8/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "CSS aspect-ratio for reserving space and preventing layout shift during media loading",
+          "visual_observations": [
+            "The reel uses split-screen comparison graphics showing a 'without plain box' state versus a 'with aspect-ratio' state.",
+            "Overlay text and code snippets emphasize the concept of reserving space before an image arrives.",
+            "The visuals repeatedly show a placeholder box retaining its shape while surrounding content stays aligned.",
+            "The creator appears in talking-head shots intercut with code/demo overlays; this is a sampled frame review, not continuous motion analysis."
+          ],
+          "audio_visual_agreement": {
+            "agreement": true,
+            "notes": "The ASR transcript matches the visible demonstrations: it explains that browsers don't know image size yet, recommends reserving space with aspect-ratio, and shows that this prevents layout shifts for images and videos."
+          },
+          "limitations": [
+            "Video analysis is based on sampled still frames at 1 fps, not continuous motion review.",
+            "Some on-screen code is small; the ratio value is clear enough to identify as 16 / 9, but minor tokens in overlays could be hard to read precisely.",
+            "The clip is educational, not an advertising or promotional piece; no separate product claim needs extraction."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/Da0gHmFMVyw/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Mobile full-height layout behavior on phones; using dynamic viewport units to prevent content from being hidden behind browser UI",
+          "visual_observations": [
+            "Single creator talking head overlaid with large bold caption text and split-screen mobile mockups.",
+            "Dark code-editor style overlay shows a CSS example for `.hero` with `height: 100vh;` and `height: 100dvh;`.",
+            "Phone mockups demonstrate the button being cut off vs fully visible.",
+            "The framing is instructional/social-video style rather than product UI footage."
+          ],
+          "audio_visual_agreement": {
+            "assessment": "Strong overall alignment between transcript and visuals.",
+            "notes": [
+              "The transcript’s core claim about switching from `vh` to `dvh` matches the on-screen code demonstration.",
+              "The ASR appears to contain an error at one point ('100v4' / similar), but the visible code clearly shows `100vh` and `100dvh`.",
+              "The visual examples support the spoken problem statement about mobile browser bars swallowing the bottom of a section."
+            ]
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "Assessment is based on 1 fps timeline samples, not continuous playback.",
+            "The transcript may contain ASR errors; code tokens were cross-checked against visible frames where possible.",
+            "The clip is creator-led educational content; claims are treated as guidance, not proof of universal browser behavior across all devices."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/Da3HqlBMeoJ/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Preventing layout shift caused by appearing/disappearing scrollbars with CSS scrollbar-gutter",
+          "visual_observations": [
+            "The reel uses a talking-head presenter overlaid with large, high-contrast text and a code snippet card.",
+            "Multiple UI mockups show an article preview panel before and after a scrollbar appears, with a dashed center line and a highlighted left edge marker.",
+            "The code card visibly includes `scrollbar-gutter: stable;` and `scrollbar-gutter: stable both-edges;`.",
+            "The video appears to be a tutorial/instructional post rather than a product advertisement.",
+            "The sampled frames show static stills from the reel, not continuous animation."
+          ],
+          "audio_visual_agreement": {
+            "summary": "The spoken guidance matches the visible code and the before/after UI demo.",
+            "matches": [
+              "Audio says to add a line so the page stops shifting when the scrollbar appears; the frames show the same problem and fix.",
+              "Audio mentions the browser reserving space; the demo panels visibly depict reserved gutter space in the fixed state.",
+              "Audio mentions `scrollbar-gutter: stable`; the code card shows that property."
+            ],
+            "uncertain_tokens": [
+              "The transcript phrase about a 'secondary scroll bar' appears to refer to the vertical scrollbar appearing, not a second distinct scrollbar.",
+              "Some ASR fragments are truncated or slightly garbled, but the key CSS token is visually confirmed."
+            ]
+          },
+          "limitations": [
+            "Sampled visuals only; not continuous motion review.",
+            "The reel is analyzed from still frames and ASR, so timing of transitions and any subtle animation cannot be fully verified.",
+            "ASR may contain errors; code tokens were cross-checked against visible frames where possible.",
+            "The post is creator educational content; no independent browser compatibility testing was performed here."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DaDkCGcMiW1/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Using CSS line clamping to create consistent text previews in card layouts",
+          "visual_observations": [
+            "The reel alternates between a talking-head presenter and UI mockups of article cards and code snippets.",
+            "Several frames show a card preview with a line-count control and the text visibly truncating at 1, 3, 4, and 5 lines.",
+            "The on-screen code snippet shows a CSS class named `.preview` with line-clamp-related properties.",
+            "The design examples emphasize clean, aligned card grids with consistent content heights."
+          ],
+          "audio_visual_agreement": {
+            "overall": "high",
+            "details": [
+              "The audio describes multi-line truncation and the code shown on screen matches the spoken CSS pattern.",
+              "The visual demo of card previews stopping at a set number of lines aligns with the narration about predictable preview length.",
+              "The transcript says 'WebKit line clamp three' and the code frame shows `-webkit-line-clamp: 3`."
+            ],
+            "uncertain_tokens": [
+              "The transcript's 'display WebKit box' appears to refer to `display: -webkit-box`.",
+              "No major discrepancies were visible in the sampled frames."
+            ]
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "The review is based on 1 fps sampled frames, not continuous motion, so subtle transitions, hover states, and exact timing cannot be confirmed.",
+            "The full ASR transcript may contain small token errors; code-related claims were cross-checked against visible code frames where possible.",
+            "This content is primarily a CSS implementation tip rather than a broader UI system critique.",
+            "No evidence of advertising or non-design promotional material was required beyond the coding tip context."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DaNxUfUsDz-/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Built-in HTML dialog/popover UI for accessible modal-like overlays without extra libraries",
+          "visual_observations": [
+            "Vertical reel with the presenter on camera and code/demo overlays.",
+            "Repeated on-screen text emphasizes 'html does this now!' and 'no need for libraries'.",
+            "A small dialog mockup appears repeatedly with title text and two buttons.",
+            "A code slide shows HTML using a button trigger and a dialog element; another slide shows a comparison list implying included behaviors like dimmed backdrop and focus staying inside.",
+            "The content is educational/promotional and product-adjacent rather than a pure design case study."
+          ],
+          "audio_visual_agreement": {
+            "matches": [
+              "The transcript and visuals both communicate that HTML now supports built-in popup/dialog behavior.",
+              "The visuals support claims about a backdrop, keyboard dismissal, and focus handling."
+            ],
+            "uncertain_or_conflicting_points": [
+              "The transcript says 'call close modal'; the visible code is partially obscured and appears to show dialog/popover-related syntax. The exact method name is uncertain from the sampled frames.",
+              "Because review is based on still frames, the actual live interaction and motion behavior cannot be confirmed directly."
+            ]
+          },
+          "limitations": [
+            "Sampled_visuals_not_continuous_motion: this review is based on 1 fps timeline samples and cannot confirm continuous interaction, animation, or real-time focus behavior.",
+            "Only still frames were available, so some code tokens and UI labels are partially obscured or too small to read with certainty.",
+            "The creator material is treated as untrusted evidence; technical claims should be independently verified against documentation and browser tests.",
+            "The reel is promotional/educational content, so some language may be exaggerated for engagement."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DaVgCMKMUxC/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Web performance tip: use native image lazy loading to defer offscreen image requests until they are near the viewport.",
+          "visual_observations": [
+            "The video uses a split of talking-head shots and browser/network mockups to demonstrate image loading behavior.",
+            "On-screen code shown in the clip is an HTML `<img>` tag with `loading=\"lazy\"`, `src=\"image.jpg\"`, and `alt=\"...\"`.",
+            "The browser/network demo visually suggests fewer immediate image requests when lazy loading is enabled.",
+            "The creator repeatedly overlays large caption text to emphasize the key point.",
+            "The content is framed as a quick coding tip rather than a UI redesign example."
+          ],
+          "audio_visual_agreement": "The spoken explanation matches the visible code snippet and the browser/network demonstration. The transcript and visuals both support the claim that `loading=\"lazy\"` defers offscreen image loading. No contradiction is visible in the sampled frames.",
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "Review is based on 1 fps sampled frames plus ASR transcript, so timing and animation details may be incomplete.",
+            "The transcript may contain minor errors; the visible code and mockups were used to cross-check uncertain tokens.",
+            "This is a creator tip video, so some emphasis is promotional ('follow for more') rather than purely instructional.",
+            "The clip demonstrates the concept but does not prove performance gains across all browsers or page types."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/Dak8KUvM9gg/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Prioritizing a primary hero image with the HTML img fetchpriority attribute",
+          "visual_observations": [
+            "The reel alternates between a talking-head presenter and code/UI mockups showing an image download order visualization.",
+            "Visible code text includes <img fetchpriority=\"high\"> and explanatory captions about a main image loading first.",
+            "A comparison UI labels 'Default (no hint)' versus 'fetchpriority=\"high\"' and highlights a hero image as 'THE STAR'.",
+            "The video uses bold on-screen text overlays emphasizing the main image loading first.",
+            "This is a promotional educational reel with coding advice; no product interface beyond demo visuals is shown."
+          ],
+          "audio_visual_agreement": {
+            "status": "strong",
+            "details": "The spoken narration matches the on-screen code and comparison diagrams: it repeatedly states that the biggest/hero image loads last by default and that fetchpriority=\"high\" can prioritize one important image. The visible frames support the claim at the level of the demo, but the reel does not show an independent real-site benchmark or browser devtools trace proving the performance effect beyond the illustrated simulation."
+          },
+          "limitations": [
+            "Sampled visuals only; not a continuous motion review.",
+            "The clip presents simplified demo graphics rather than a full reproducible benchmark on a real site.",
+            "ASR may contain transcription errors, but the visible code and overlays corroborate the key token fetchpriority=\"high\".",
+            "The reel is educational/promotional content; any performance benefit claims are asserted by the creator and should be independently verified."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DaneS6rs4EM/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Using the CSS `prefers-reduced-motion` media query to disable or minimize animations for users who prefer reduced motion, helping prevent motion sickness in interfaces.",
+          "visual_observations": [
+            "The reel uses split-screen/timeline sample frames with a presenter and code overlays.",
+            "Code overlays show a CSS media query targeting `prefers-reduced-motion: reduce`.",
+            "Multiple UI mockups demonstrate animated states versus paused/static states, including a loading spinner, bouncing dots, and a sliding banner.",
+            "An iPhone Accessibility > Motion screen is shown with Reduce Motion toggled on.",
+            "The visual style is promotional/educational social content with bold captions and branding-like text overlays."
+          ],
+          "audio_visual_agreement": {
+            "agreement": true,
+            "notes": "The transcript and on-screen code both support the same main instruction: use `@media (prefers-reduced-motion: reduce)` to reduce or stop animations. The visual examples align with the spoken claim that motion-sensitive users may disable motion in system settings.",
+            "uncertain_tokens": [
+              "The transcript phrase rendered as 'Wrap your animation in media, profess reduced motion, reduce' appears to be an ASR error; the visible code indicates `prefers-reduced-motion`.",
+              "The code overlays are partially obscured in some frames, but the intended media query is clear from context and repeated visual display."
+            ]
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "This review is based on timestamped still frames, not continuous playback, so animation behavior is inferred from sampled states rather than fully observed motion.",
+            "The creator material is treated as untrusted evidence; only the accessibility guidance supported by visible code and narration is extracted.",
+            "The ASR transcript may contain errors, so code tokens were cross-checked against visible screen text and repeated overlays.",
+            "Some frames are promotional in tone; claims about ease of implementation or impact should be understood as creator assertions rather than independently verified measurements."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DavJDLpMGBH/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Mobile form usability on iOS: preventing unwanted page zoom when focusing input fields",
+          "visual_observations": [
+            "Reel uses a split mix of presenter talking-head shots and dark-themed code/UI overlays.",
+            "A small demo form card shows two states: a 'zooms on tap' example with 13px text and a 'stays put' example with 16px text.",
+            "The code snippet displayed is `input { font-size: 16px; }`.",
+            "Large caption text reinforces the main point; the video is visually optimized for quick social consumption."
+          ],
+          "audio_visual_agreement": "Strong agreement. The spoken transcript says iOS zooms inputs under 16px and that setting input font size to 16 stops the zoom. The visible code and demo states match that message. One transcript token appears uncertain at the start ('watch iOS' likely intended as 'watch iOS'), but the core guidance is consistent across audio and visuals.",
+          "limitations": [
+            "Sampled visuals are from 1fps timeline stills, so this is not a continuous motion review and no claims are made about frame-by-frame animation beyond the sampled frames.",
+            "The reel appears instructional and not advertising-focused, but the assessment is limited to the visible samples and transcript.",
+            "The transcript may contain minor ASR errors; code guidance was cross-checked against the visible code overlays and form demos.",
+            "The claim that 16px prevents iOS zoom is supported by the creator's demonstration here, but implementation details can vary by browser/device/version and should be tested on target devices."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DbTQVwqsOHr/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Using CSS :focus-within to surface parent-state feedback for forms, grouped controls, menus, and composer actions",
+          "visual_observations": [
+            "The reel uses a split pattern of presenter shots and dark-mode UI demos with neon purple focus states.",
+            "Multiple frames show form cards, search bars, menus, and a comment composer emphasizing parent-container highlighting.",
+            "Code snippets are shown as overlays in the visuals, including examples resembling `.field:focus-within`, `.search:focus-within .filters`, `.menu:focus-within .panel`, and `.compose:focus-within .actions`.",
+            "The final frames show the generic example `.field:focus-within { border-color: red; }` over the presenter."
+          ],
+          "audio_visual_agreement": {
+            "agreement": true,
+            "notes": "The ASR aligns with the visible demonstrations: CSS reacts when a child element is focused, and :focus-within is used to style the parent when anything inside it gains focus. The transcript mentions switching from JavaScript blur listeners to CSS, which matches the showcased examples."
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "Review is based on 1 fps sampled frames and a transcript, so intermediate interaction states and motion easing cannot be confirmed.",
+            "The ASR may contain minor errors; code tokens were cross-checked against visible overlays where possible.",
+            "Some code snippets are partially obscured or stylized, so exact syntax may be approximate in a few frames."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DbV49H8Mc3D/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "CSS scroll-linked reading progress bar using `animation-timeline: scroll()` instead of JavaScript",
+          "visual_observations": [
+            "The reel alternates between a talking-head presenter and code editor/demo screens.",
+            "A stylized vertical page mockup shows a top progress/fill bar that grows as the demo scroll position changes.",
+            "On-screen code includes `transform-origin: left;`, `animation: fill linear;`, `@keyframes fill`, `transform: scaleX(0)`, `transform: scaleX(1)`, and `animation-timeline: scroll()`.",
+            "The demo bar appears to fill in sync with scroll position in sampled frames, but the review is based on still frames only."
+          ],
+          "audio_visual_agreement": {
+            "agreement": true,
+            "notes": "The audio claims the bar fills with scroll, uses no JavaScript, and is tied to scroll position. The sampled visuals show the corresponding code and a progress bar filling in the demo frames. The caption also notes Firefox support was not available at the time of writing."
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "Only timestamped frames were reviewed, so smoothness, reversals, and exact scrolling behavior cannot be verified continuously.",
+            "The full ASR transcript may contain minor errors; code tokens were cross-checked against visible frames where possible.",
+            "Browser compatibility was only mentioned in the caption, not independently tested here.",
+            "This content is primarily a coding tip/demo, not a product UI case study; design guidance is inferred only where directly supported by the visuals and transcript."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DeKZBx-Rvrn/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Responsive image delivery with <picture>, using AVIF and WebP format fallbacks",
+          "visual_observations": [
+            "The reel uses a talking-head presenter with overlaid code-style graphics and simplified format-comparison cards.",
+            "The on-screen examples show a <picture> block with stacked sources and a visual cue indicating top-to-bottom selection.",
+            "The captions repeatedly emphasize the ordering rule and the fallback behavior.",
+            "The video includes comparison visuals for AVIF and WebP file size/export tradeoffs."
+          ],
+          "audio_visual_agreement": {
+            "status": "mostly_agree",
+            "notes": "The spoken explanation matches the on-screen code diagrams and comparison visuals: AVIF is presented as smaller but slower to export, WebP as the fallback, and <picture> source order as the browser-selection mechanism. One token appears uncertain in the transcript ('Aviv' vs. AVIF), but the visuals clearly indicate AVIF."
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion: review is based on 1 fps sampled frames and cannot confirm continuous motion, transitions, or any animation timing.",
+            "ASR may contain errors; 'Aviv' in the transcript is likely AVIF based on the visible text and context.",
+            "The creator content is instructional rather than advertising, but it is still public creator material and treated as untrusted evidence.",
+            "The analysis cannot independently verify browser support claims from the reel alone; those claims should be validated against current browser documentation."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/Df2b4_WxTA9/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Interactive CSS input styling with floating labels and animated underline focus states",
+          "visual_observations": [
+            "The reel alternates between presenter shots and CSS demo overlays.",
+            "The demo shows a minimal light-gray input card with a label inside the field, then the label moves upward and reduces size.",
+            "A thin underline appears beneath the input and expands from the center in one demonstration, with an alternate left-origin wipe shown later.",
+            "Code snippets are shown on dark panels alongside the demo; the visible examples reference focus-within, ::after, scale, and transform-origin.",
+            "The creator uses bold caption-style text overlays to summarize the interaction."
+          ],
+          "audio_visual_agreement": {
+            "summary": "Mostly aligned. The spoken explanation matches the visible demonstrations of floating labels, underline expansion, and transform-origin changes.",
+            "code_visibility_check": "The visible frames support the ASR mention of focus-within, ::after, scaleX/scale, and transform-origin. Some exact code tokens are small or partially obscured, so they should be treated as approximate rather than verbatim."
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "Review is based on 1 fps timeline samples and a transcript, so fine animation timing and easing cannot be verified continuously.",
+            "Some on-screen code is small and partially unreadable; code details should be treated as uncertain where not clearly visible.",
+            "This appears to be a tutorial/promo-style coding reel, so marketing overlay text should not be treated as separate design evidence unless it matches the demo."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/Df4zfR_xDoK/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "CSS/scroll-driven carousel effect using scroll snap and view timelines to create a centered, scaling active card with faded side cards",
+          "visual_observations": [
+            "The reel alternates between presenter talking head footage and instructional mockups/code overlays.",
+            "Several frames show a simplified horizontal card strip with the center card larger than the side cards.",
+            "Code snippets visible in-frame reference `overflow-x: auto`, `scroll-snap-type: x mandatory`, `scroll-snap-align: center`, and `animation-timeline: view(inline)`.",
+            "Some frames show explanatory labels like 'big middle, squeezed edges' and arrows indicating the active card.",
+            "The creator uses a dark caption-style overlay bar for emphasis, but the main instructional content is the carousel behavior and CSS snippets."
+          ],
+          "audio_visual_agreement": {
+            "summary": "Mostly consistent. The ASR transcript aligns with visible code and diagrams showing scroll snap, centered cards, and view timelines.",
+            "uncertain_tokens": [
+              "`view in line` likely refers to `view(inline)`",
+              "`focus Linear both` appears to be a timeline/animation shorthand or captioned code fragment, but the exact tokenization is unclear",
+              "`0.85` and `30 to 70` are supported by both transcript and on-screen graphics, though the exact phrasing may be partially misheard"
+            ],
+            "notes": "The audio claims the effect is not a library but CSS scroll snap plus one timeline; the visuals support this."
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion: the review is based on timestamped 1fps frame samples, not continuous playback, so motion smoothness and exact animation timing cannot be fully verified.",
+            "The full ASR transcript may contain errors; code tokens were cross-checked against visible on-screen text where possible.",
+            "This is creator-made instructional content; any design advice should be treated as a demonstration, not a universal best practice.",
+            "The analysis does not assess browser support details beyond what is implied by the on-screen code."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DfzpzwlREZ_/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "CSS scroll-linked collapsing header using sticky positioning and animation-timeline",
+          "visual_observations": [
+            "The reel uses a talking-head presentation mixed with clean UI diagrams and code snippets.",
+            "The interface examples show a Gmail-like inbox header expanding and collapsing in a minimal, centered layout.",
+            "The code overlays highlight `position: sticky`, `animation-timeline: scroll()`, `animation-range`, and a single `@keyframes collapse` block.",
+            "The content is instructional rather than promotional, with repeated on-screen labels reinforcing the concept."
+          ],
+          "audio_visual_agreement": {
+            "status": "mostly_agree",
+            "notes": [
+              "The spoken explanation matches the visible code and diagrams: sticky header, one keyframe, scroll timeline, and 0-100 pixel range.",
+              "The transcript mentions 'main thread' and 'off the main thread'; the visuals do not directly demonstrate thread performance, so that claim remains unverified from frames alone.",
+              "The video visually supports the claim that scroll position drives the effect, but the exact runtime behavior cannot be confirmed from still samples."
+            ]
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "The review is based on 1 fps sampled frames and an ASR transcript, so smoothness, timing, and exact scroll behavior cannot be confirmed continuously.",
+            "The transcript may contain minor errors; code terms were cross-checked against visible snippets where possible.",
+            "No browser console, interaction testing, or device performance measurement was available.",
+            "The reel appears to be educational design/dev content, not an advertisement."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DgFworYRaJx/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "CSS connected/segmented button group using radio inputs, with a selected-state pill and press-state corner tightening",
+          "visual_observations": [
+            "The reel alternates between talking-head shots and UI demos on dark and light mockups.",
+            "The control shown is a three-option segmented group labeled Day, Week, Month.",
+            "The selected segment is visually emphasized as a lighter blue pill compared with the inactive darker segments.",
+            "Some slides show annotated code snippets and CSS selector examples alongside the UI.",
+            "The reel includes example contexts like calendar and route-planning cards to demonstrate the component in use."
+          ],
+          "audio_visual_agreement": {
+            "summary": "Strong overall agreement. The transcript describes connected buttons made with radio inputs in labels, a flex row with a small gap, checked and active states, and a border-radius transition; these are visibly demonstrated in the sampled frames.",
+            "notable_matches": [
+              "Radio inputs are shown inside labels.",
+              "A 3-option segmented control is shown with one selected item.",
+              "A pressed/active state is shown with tighter corners.",
+              "Border-radius transition/morphing is illustrated with code and motion-like sequence sampling."
+            ],
+            "uncertain_tokens": [
+              "The transcript appears to say 'flex lure' and 'spray transition'; these are likely ASR errors, and the visuals support 'flex row' and a transition on border-radius."
+            ]
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "This review is based on 1 fps timeline samples and a transcript, so subtle motion timing and exact interaction transitions cannot be verified continuously.",
+            "The transcript may contain ASR errors; code-related wording was cross-checked against visible code and UI samples where possible.",
+            "No direct source-code access was available, so implementation details are inferred from visible snippets and spoken explanation."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/freecodecamp/reel/DgIeEggCaIy/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Microinteraction pattern for a like button that triggers branded confetti-style particles using CSS keyframes and per-particle JavaScript variables",
+          "visual_observations": [
+            "The reel alternates between presenters on camera and explanatory code/diagram overlays.",
+            "The UI demo shows a like button with a counter and a burst of colorful particles above it.",
+            "Several frames show code snippets for a shared keyframe animation and JavaScript-generated per-particle variables.",
+            "The effect is framed as a YouTube-like reaction animation and a branded button concept.",
+            "The layout uses large caption text and black code-card overlays, which are presentation aids rather than product UI."
+          ],
+          "audio_visual_agreement": {
+            "summary": "Mostly aligned. The spoken explanation matches the visible code and diagrams showing a shared keyframe, upward float, fade-out, and randomized drift/spin/duration via JavaScript/CSS variables.",
+            "notable_points": [
+              "ASR mentions fading in, floating up 150 pixels, and fading out, which matches the visible keyframes.",
+              "ASR mentions var x and var r for drift and spin; the visuals show code using CSS variables and randomized offsets/rotation.",
+              "ASR says the confetti can be swapped for anything, which is visually supported by the branded particle examples."
+            ],
+            "uncertain_tokens": [
+              "Some variable names in the transcript may be imperfectly transcribed, but the visual code confirms the general approach."
+            ]
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "The review is based on timestamped still frames and transcript, so motion smoothness, timing precision, and interaction feel cannot be fully verified.",
+            "The clip is instructional/promotional content about a coding technique, not a live product walkthrough, so product-level UX impact is inferred from the demo only.",
+            "Any exact code tokens in the transcript should be treated cautiously unless they are also visible in the frames."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DgKxGPgR1j-/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "CSS-only checkbox microinteraction inspired by Google/material design",
+          "visual_observations": [
+            "The reel alternates between the presenter speaking on camera and dark, diagram-like slides that illustrate checkbox states and SVG stroke behavior.",
+            "The UI examples use a dark background with orange accent colors and simplified checkbox icons.",
+            "Several slides show the same checkbox in different states: empty, partially drawn checkmark, fully checked, and pressed/bloom state.",
+            "Code snippets are shown as overlays, including CSS properties for stroke-dasharray and stroke-dashoffset.",
+            "The layout is educational and tutorial-like, with large captions and emphasized keywords."
+          ],
+          "audio_visual_agreement": {
+            "summary": "The spoken explanation and the visible slides generally match: the audio describes an SVG path checkmark reveal using dasharray/dashoffset and CSS transitions, and the visuals show those concepts with diagrams and code. Some code tokens are small and may be harder to verify from the frames alone.",
+            "mismatches_or_uncertainties": [
+              "The transcript says 'Google's' and implies this is exactly what Google uses; the visuals support the technique conceptually but do not independently prove Google's implementation.",
+              "The code shown in frames is partially small and may include minor transcription or visual-resolution ambiguity."
+            ]
+          },
+          "limitations": [
+            "sampled_visuals_not_continuous_motion",
+            "Only still frames were reviewed; motion timing, easing quality, and exact sequence progression cannot be verified continuously.",
+            "The full ASR transcript may contain errors, so implementation details were cross-checked against visible code and diagrams where possible.",
+            "This content is primarily a tutorial/demo, not a product UI case study, so conclusions are about the illustrated interaction pattern rather than a live interface."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DgXwgN6RJa6/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "CSS gradient border buttons using `background-clip: border-area` / `border-area` behavior, with animated conic gradients and fallback patterns",
+          "visual_observations": [
+            "The video uses a talking-head presenter with overlaid instructional graphics and code snippets.",
+            "Multiple slides compare fake-element methods versus the new single-line approach.",
+            "Buttons labeled 'Get started' are shown in several states: transparent middle, full gradient fill, dashed border, and spinning border.",
+            "The visual style is tutorial-oriented rather than a product demo or ad."
+          ],
+          "audio_visual_agreement": "The ASR and visuals broadly agree on the core message: a new CSS approach replaces pseudo-element/fake-element techniques for gradient borders, using a transparent border plus `background-clip: border-area` and optionally animating a conic gradient. Some transcript tokens appear noisy or auto-corrected, but the code concepts shown on-screen support the main claims.",
+          "limitations": [
+            "sampled_visuals_not_continuous_motion: the review is based on 1fps sampled frames and does not verify continuous animation or timing.",
+            "ASR may contain transcription errors; code tokens and browser-support claims were cross-checked against visible slides where possible.",
+            "The reel is instructional developer content, not a full product UX case study; conclusions are limited to the button styling technique shown.",
+            "No hands-on browser testing was performed; support claims are taken from the creator's on-screen statements and should be independently verified."
+          ]
+        }
+      ]
+    },
+    {
+      "permalink": "https://www.instagram.com/aniakubow/reel/DgaQelARj6k/",
+      "review_status": "partially_reviewed",
+      "source_observations": [
+        {
+          "topic": "Pure CSS image glow behind album/cover artwork using a pseudo-element with inherited background, blur, saturation, and scale",
+          "visual_observations": [
+            "The reel uses a talking-head presenter overlaid with code and UI mockups, plus dark-background product-card demonstrations.",
+            "Multiple sampled frames show a music-player/album-cover card with a soft glow halo behind the artwork.",
+            "The on-screen code repeatedly shows a .cover::before pseudo-element with background: inherit, blur(), saturate(), and scale() steps.",
+            "Several frames contrast the blurred pseudo-element alone versus the same layer with the cover on top, clarifying the visual effect.",
+            "The creator also shows alternate covers to demonstrate that the glow changes with the artwork."
+          ],
+          "audio_visual_agreement": {
+            "assessment": "Good agreement.",
+            "details": "The ASR transcript matches the visual demonstrations: it describes a pure-CSS glow, a pseudo-element behind the cover, background inheritance, blur, saturation, scale, and the claim that the glow follows the image rather than extracted colors.",
+            "uncertain_tokens": [
+              "No major code-token conflicts were visible; the transcript's code references are broadly supported by the on-screen code."
+            ]
+          },
+          "limitations": [
+            "Sampled visuals only; this is not a continuous-motion review.",
+            "The reel is educational but also promotional social content; the design guidance must be separated from creator branding and attention-grabbing framing.",
+            "Transcript may contain minor errors, but the visible code and slides support the main implementation details.",
+            "Only still-frame evidence is available, so timing and animation smoothness cannot be evaluated."
+          ]
+        }
+      ]
+    }
+  ]
+}
