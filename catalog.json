@@ -10,6 +10,16 @@
         "Python 3 for local search"
       ],
       "status": "available"
+    },
+    {
+      "name": "explain-my-changes",
+      "title": "Explain My Changes",
+      "path": "skills/explain-my-changes",
+      "summary": "Interactive coaching to explain uncommitted code changes, tradeoffs, risks and edge cases before committing.",
+      "requires": [
+        "Git and a local repository"
+      ],
+      "status": "available"
     }
   ]
 }

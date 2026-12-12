@@ -1,6 +1,8 @@
 {
   "algorithm": "sha256",
   "files": {
+    "skills/explain-my-changes/SKILL.md": "8d6ac937222e4fef96c79c2f8834a425377decd46b461bb1fa6ca95e029a8db8",
+    "skills/explain-my-changes/agents/openai.yaml": "2090f78e06980e1fb18455ef198782f1a3c23a672e0d436e91b03f26c3705575",
     "skills/ui-ux-pro-max/SKILL.md": "8bdd6315887f27c777034505a1ff5eb0bd3b332df9665b2ed79ecd2856b54339",
     "skills/ui-ux-pro-max/data/app-interface.csv": "331e7cf2c0b222d80c566c5f255c63cb339f65bfd02e471a720f28e4864a9f08",
     "skills/ui-ux-pro-max/data/catalog-summary.json": "6638da97231c07fb5cef3cd9d3ce483ca7b2f9748980f8c27490eb03968d8894",

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explain My Changes"
+  short_description: "Quiz me until I can explain my code changes"
+  default_prompt: "Use $explain-my-changes to check that I understand my uncommitted code changes."

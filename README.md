@@ -1,8 +1,8 @@
 # Codex Skill Library
 
 Reusable skills for Codex, organized as independent, portable folders. This
-repository currently packages an existing UI/UX Pro Max skill with curated,
-source-linked additions and validation. It does not claim that all bundled
+repository includes UI/UX Pro Max with curated, source-linked additions and
+validation, plus interactive coaching for understanding code changes. It does not claim that all bundled
 reference data or upstream implementation was authored here.
 
 ## Available skills
@@ -10,6 +10,7 @@ reference data or upstream implementation was authored here.
 | Skill | Use it for | Runtime |
 | --- | --- | --- |
 | [UI/UX Pro Max](skills/ui-ux-pro-max/SKILL.md) | Layout, typography, accessibility, interaction patterns and stack-specific guidance | Python 3 for local search |
+| [Explain My Changes](skills/explain-my-changes/SKILL.md) | Coaching and quizzes to understand uncommitted code changes before committing | Git and a local repository |
 
 The machine-readable index is [catalog.json](catalog.json).
 
