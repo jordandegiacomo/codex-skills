@@ -19,4 +19,4 @@ python3 "$SKILL_DIR/scripts/assemble.py" scenes.json lesson.mp4
 
 The output is a new 1280 × 720, 24 fps H.264/AAC file. The helper uses the first video stream of the visual and first audio stream of the narration. For a single scene with several important reveals, time those reveals inside the animation to the actual speech, or split at natural pauses. Holding a final frame aligns scene boundaries only.
 
-Check chapter starts and the presence of both media streams with `ffprobe -v error -show_chapters -show_streams lesson.mp4`. Scrub and listen to the actual export as well.
+Check chapter starts and the presence of both media streams with `ffprobe -v error -show_chapters -show_streams lesson.mp4`. Scrub the actual export as well. Listen when audio perception is available; otherwise report the listening limitation and use transcript/timing checks without claiming an audible review.

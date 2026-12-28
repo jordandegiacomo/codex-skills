@@ -1,0 +1,31 @@
+# Saved code explainer defaults
+
+These are Jordan’s selected defaults for future code explainer videos, confirmed 2026-12-28. A current request overrides them. They apply to this format rather than other video projects.
+
+## Narration
+
+- Provider: Sound speech generation, using its available voice catalog/tool.
+- Selection: **Voice B**.
+- Exact voice ID: `voice_vc_e73ffe29789c_b7d3cf6038ae478e9d3b73c3bb04b40f`.
+- Delivery direction: Explain to a colleague. Casual, direct, matter-of-fact delivery with connected sentences, relaxed endings, and natural phrasing. Avoid exaggerated enunciation, a presenter performance, or a robotic cadence. No added music or effects unless requested.
+- Reuse this approved voice without asking the user to cast it again. Confirm that the ID is still available before generation; if unavailable, explain the limitation and get a replacement sample approved rather than silently changing voices.
+- Voice selection is user approval of the sample, not proof that agents have listened to subsequent audio. Keep pronunciation and naturalness claims tied to an actual listening review.
+
+## Visual reference
+
+**Reverse Linked List II in C++ | LeetCode92**, the first video made with this skill and uploaded to Tech With Jordan:
+https://www.youtube.com/watch?v=xZ-FouLr2F0
+
+Use the actual video as the default visual reference. Previously inspected features:
+
+- Very dark navy board; thin white/teal rectangular objects and cyan links; restrained amber accents.
+- Comic Neue handwritten headings, with monospaced code and object labels.
+- Stable horizontal working diagram with pointers and arrowheads anchored to object boundaries.
+- Short code blocks above the diagram, with the executing line highlighted.
+- Short smooth transitions, dimmed relinks/crossfades, and explicit REPLAY/FLASHBACK cues. Recompute attached geometry during movement and preserve object identities.
+
+Adapt motion to the algorithm. For an array that remains fixed, move the index marker or a copied stack token rather than rearranging the input cells. Do not infer elaborate motion from a static reference frame.
+
+Preserve the updated presentation choices even where the reference differs: show the whole question and read it with section highlights; omit the reference’s running bottom captions. Keep useful code, mathematical working and diagram labels. Pending values and final answers must be visually distinguishable, including zeros.
+
+Independent review is the default before delivery. Check the actual encoded video, including intermediate animation frames, and preserve any limitations of the review.

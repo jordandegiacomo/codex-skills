@@ -1,9 +1,10 @@
 {
   "algorithm": "sha256",
   "files": {
-    "skills/code-explainer-video/SKILL.md": "f2cbc1ff4798fa1e3b415ff520335133633b87f109c555d6e7ae7ae3d6e01cbe",
+    "skills/code-explainer-video/SKILL.md": "b27f03ea23d85ffc05b8d6fcbb03b1311c9e0b5ce5912458ac18d60b3e5f58d2",
     "skills/code-explainer-video/agents/openai.yaml": "33823ced364d4e98e318c1c517acd2e727f78730f31247901bae06c40aad0700",
-    "skills/code-explainer-video/references/assembly.md": "149a85a7e1ac14dee29f122e0558f84bc276cdfe1e3c105fefa374fa751a0b8c",
+    "skills/code-explainer-video/references/assembly.md": "b1fe99ec4bf90719667b52db34267ae9da5110dcd9dde0c56919a53f03493a6a",
+    "skills/code-explainer-video/references/defaults.md": "3574d6ec9c061d21ccf891298917969ae2f51d92f792d1658e5ea37d59b23959",
     "skills/code-explainer-video/references/storyboard.md": "7325c3afb64a941f9f14b62fbd18a0f5a637cef449ba94a9eef8a8dfc33c9a9b",
     "skills/code-explainer-video/scripts/assemble.py": "ef7cf518a8e55f4d9b05d5c6499658b25bbda0383dad476fb869f885117b05ca",
     "skills/code-explainer-video/scripts/tests/test_assemble.py": "514372cc7befe64d11fb114abf83f355b8185c1b943acc51e743f2a7d21e930f",
