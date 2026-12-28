@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Explainer Video"
+  short_description: "Teach an algorithm with a narrated whiteboard walkthrough"
+  default_prompt: "Use $code-explainer-video to teach this algorithm visually, then walk through my code."
