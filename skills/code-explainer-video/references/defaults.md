@@ -28,4 +28,4 @@ Adapt motion to the algorithm. For an array that remains fixed, move the index m
 
 Preserve the updated presentation choices even where the reference differs: show the whole question and read it with section highlights; omit the reference’s running bottom captions. Keep useful code, mathematical working and diagram labels. Pending values and final answers must be visually distinguishable, including zeros.
 
-Independent review is the default before delivery. Check the actual encoded video, including intermediate animation frames, and preserve any limitations of the review.
+Independent review by a separate high-compute reasoning agent is required before delivery, using the model-selection and evidence requirements in SKILL.md. Check the actual encoded video, including intermediate animation frames, and preserve any limitations of the review.
