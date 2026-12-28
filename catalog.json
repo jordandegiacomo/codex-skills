@@ -20,6 +20,17 @@
         "Git and a local repository"
       ],
       "status": "available"
+    },
+    {
+      "name": "code-explainer-video",
+      "title": "Code Explainer Video",
+      "path": "skills/code-explainer-video",
+      "summary": "Create narrated whiteboard lessons that explain an algorithm visually and trace the same example through code in any language.",
+      "requires": [
+        "An animation renderer and a narration source for narrated lessons",
+        "Optional assembly helper: Python 3.9+, FFmpeg with libx264/AAC, and ffprobe"
+      ],
+      "status": "available"
     }
   ]
 }
