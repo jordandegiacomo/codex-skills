@@ -2,7 +2,8 @@
 
 Reusable skills for Codex, organized as independent, portable folders. This
 repository includes UI/UX Pro Max with curated, source-linked additions and
-validation, plus interactive coaching for understanding code changes. It does not claim that all bundled
+validation, interactive coaching for understanding code changes, and narrated
+whiteboard lessons for algorithms. It does not claim that all bundled
 reference data or upstream implementation was authored here.
 
 ## Available skills
@@ -11,6 +12,7 @@ reference data or upstream implementation was authored here.
 | --- | --- | --- |
 | [UI/UX Pro Max](skills/ui-ux-pro-max/SKILL.md) | Layout, typography, accessibility, interaction patterns and stack-specific guidance | Python 3 for local search |
 | [Explain My Changes](skills/explain-my-changes/SKILL.md) | Coaching and quizzes to understand uncommitted code changes before committing | Git and a local repository |
+| [Code Explainer Video](skills/code-explainer-video/SKILL.md) | Narrated algorithm animations and code walkthroughs in any language | Animation renderer and narration source. Optional assembly with Python 3.9+, FFmpeg and ffprobe |
 
 The machine-readable index is [catalog.json](catalog.json).
 
