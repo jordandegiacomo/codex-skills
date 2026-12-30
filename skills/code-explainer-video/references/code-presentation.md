@@ -36,6 +36,8 @@ Distinguish runtime mechanisms from data structures the learner explicitly creat
 
 A tour of several call sites is a preview, not an execution trace. Label it and use reference emphasis. During execution, identify which frame owns the displayed code. If the caller remains highlighted on a recursive call while its descendants move elsewhere, label it as waiting for that call to return. Update the stack and active cell consistently before resuming the caller or outer scan.
 
+During recursive returns, distinguish control resuming in a waiting call from a new traversal or mutation. If a grid cursor would look like exploration walking backward across visited cells, clear it during unwinding and show the return in the call diagram; keep visited marks stable. A real neighbor probe of a visited cell is a separate guard evaluation, not a second mark.
+
 When a visited mark changes the control flow, reset a previous cycle illustration. Show the new attempted visit stopping at the marked cell and returning, rather than leaving an unchanged cycle on screen. Repeated stop-calls may be summarized, but the summary must not imply simultaneous calls.
 
 For component counting, distinguish discoveries from visits. Highlight the outer increment once, keep the counter steady while the helper marks several cells, then show the later scan reading a visited value and skipping that whole branch. Only a new component causes the next increment.
