@@ -18,7 +18,7 @@ Use separate visual treatments for:
 
 Reserve the execution highlight for the first role. A static bracket can identify the only increment statement without suggesting it executed on a water cell. During a cursor advance, clear the execution highlight or show the actual loop update; do not re-test the previous cell after a helper returns.
 
-Make both execution and reference emphasis clearly visible at the intended playback size. Use a contrasting line band or operand box with readable selected text; a tiny margin tick or slight text-color change is insufficient as the only focus cue. Keep the treatment within the code area and preserve adjacent annotations. For a compound guard, focus the operand being evaluated rather than implying that the entire line executes at once.
+Make both execution and reference emphasis clearly visible at the intended playback size, using the saved highlight style. A restrained line band or operand box can preserve readable selected text; a tiny margin tick or slight text-color change is insufficient as the only focus cue. Do not introduce high-saturation fills or flashing markers merely to increase visibility. Keep the treatment within the code area and preserve adjacent annotations. For a compound guard, focus the operand being evaluated rather than implying that the entire line executes at once.
 
 Use “reads” or “holds” for observed values. In C++ examples, `=` denotes a write and `==` a comparison. Reveal a grid value only after the bounds check permits reading it. Keep the highlighted statement, active coordinates and displayed state consistent.
 

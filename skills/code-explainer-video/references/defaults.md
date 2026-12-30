@@ -29,3 +29,7 @@ Adapt motion to the algorithm. For an array that remains fixed, move the index m
 Preserve the updated presentation choices even where the reference differs: show the whole question and read it with section highlights; omit the reference’s running bottom captions. Keep useful code, mathematical working and diagram labels. Pending values and final answers must be visually distinguishable, including zeros.
 
 Independent review by a separate high-compute reasoning agent is required before delivery, using the model-selection and evidence requirements in SKILL.md. Check the actual encoded video, including intermediate animation frames, and preserve any limitations of the review.
+
+## Code highlight preference
+
+Confirmed 2026-12-30: use the original restrained yellowish highlight, with a dark warm amber band (approximately `#3a3429`), gold accent (`#ffd391`), and light or gold code text. Keep explanatory focus visible from the first code scene as well as during execution. Avoid bright cyan/yellow solid fills, dark-text flips, flashing badges and large chevrons; those were too jarring. Distinguish reference, preview, execution and waiting through subtle labels or context rather than requiring different highlight colors. Judge visibility and style in actual playback, not by maximizing a contrast metric.
