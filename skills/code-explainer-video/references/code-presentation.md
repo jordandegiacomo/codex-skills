@@ -20,11 +20,21 @@ Reserve the execution highlight for the first role. A static bracket can identif
 
 Use “reads” or “holds” for observed values. In C++ examples, `=` denotes a write and `==` a comparison. Reveal a grid value only after the bounds check permits reading it. Keep the highlighted statement, active coordinates and displayed state consistent.
 
+## Turn boundary questions into an evaluation trace
+
+For a combined stopping condition, show the language's actual evaluation order. In C++ a chain of `||` operands evaluates left to right and stops at the first true operand. Trace an invalid coordinate through the bounds check and visibly mark the remaining conditions, including the grid access, as skipped. Then contrast it with valid coordinates that reach the cell check. A hypothetical unsafe order must be clearly labeled as incorrect; do not animate an invalid access as a valid program step.
+
+Separate the last valid index from the first invalid one: for a dimension of five, those are four and five. Show equality triggering `>=`. If recursion returns immediately there, do not imply that this particular trace continues arbitrarily farther beyond the edge.
+
+Explain interface choices through their effects when they caused confusion. A mutable grid reference exposes the same visited marks to the caller; a helper that communicates through those mutations can return `void`. Small dimension values can be copied, and `const` restricts changes to those local copies. Signed neighbor coordinates motivate compatible signed bounds. Naming cached vector dimensions can improve readability; `vector::size()` is already constant time. Keep these explanations scoped to the implementation being taught rather than making every lesson cover C++ parameter passing.
+
 ## Make recursive calls sequential
 
 A tour of several call sites is a preview, not an execution trace. Label it and use reference emphasis. During execution, identify which frame owns the displayed code. If the caller remains highlighted on a recursive call while its descendants move elsewhere, label it as waiting for that call to return. Update the stack and active cell consistently before resuming the caller or outer scan.
 
 When a visited mark changes the control flow, reset a previous cycle illustration. Show the new attempted visit stopping at the marked cell and returning, rather than leaving an unchanged cycle on screen. Repeated stop-calls may be summarized, but the summary must not imply simultaneous calls.
+
+For component counting, distinguish discoveries from visits. Highlight the outer increment once, keep the counter steady while the helper marks several cells, then show the later scan reading a visited value and skipping that whole branch. Only a new component causes the next increment.
 
 ## Leave time to see each mutation
 

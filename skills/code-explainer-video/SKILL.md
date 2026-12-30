@@ -19,6 +19,8 @@ Read [saved defaults](references/defaults.md) before planning voice and visuals.
 
 Before drawing a code walkthrough, read [code presentation and execution cues](references/code-presentation.md). Render excerpts from the verified source, preserve its nesting and definition syntax, and distinguish execution from previews and explanatory emphasis.
 
+When revising after a tutoring session, use the learner's actual questions to choose what needs more time. Reconcile the latest accepted implementation with every displayed signature, argument order, identifier and traversal order; earlier examples may use equivalent but different choices. Explain the consequence with a concrete state change and compress repetition elsewhere.
+
 Give each section a distinct teaching purpose. Remove repeated explanations before recording. A section asking *why* must explain the choice or tradeoff: for example, indices preserve answer positions and elapsed-day calculations that temperatures alone cannot supply. Code replay should connect statements to the earlier trace rather than retell every beat. Write narration for a viewer who has not seen the tutoring chat. Omit conversational references, optional-variable commentary, and incidental syntax corrections unless they are necessary to the lesson.
 
 ## Draw and narrate
