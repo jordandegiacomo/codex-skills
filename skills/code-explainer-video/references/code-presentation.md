@@ -32,6 +32,8 @@ Explain interface choices through their effects when they caused confusion. A mu
 
 ## Make recursive calls sequential
 
+Distinguish runtime mechanisms from data structures the learner explicitly creates. Introduce a recursion diagram as “Recursive calls — managed automatically” before showing its frames; explain that the program remembers unfinished calls, parameters and resume positions. Do not label it simply “stack” in a way that suggests the code declares a stack container. Connect the later space-complexity discussion to this automatic call-stack memory.
+
 A tour of several call sites is a preview, not an execution trace. Label it and use reference emphasis. During execution, identify which frame owns the displayed code. If the caller remains highlighted on a recursive call while its descendants move elsewhere, label it as waiting for that call to return. Update the stack and active cell consistently before resuming the caller or outer scan.
 
 When a visited mark changes the control flow, reset a previous cycle illustration. Show the new attempted visit stopping at the marked cell and returning, rather than leaving an unchanged cycle on screen. Repeated stop-calls may be summarized, but the summary must not imply simultaneous calls.

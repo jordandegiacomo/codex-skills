@@ -33,3 +33,7 @@ Independent review by a separate high-compute reasoning agent is required before
 ## Code highlight preference
 
 Confirmed 2026-12-30: use the original restrained yellowish highlight, with a dark warm amber band (approximately `#3a3429`), gold accent (`#ffd391`), and light or gold code text. Keep explanatory focus visible from the first code scene as well as during execution. Avoid bright cyan/yellow solid fills, dark-text flips, flashing badges and large chevrons; those were too jarring. Distinguish reference, preview, execution and waiting through subtle labels or context rather than requiring different highlight colors. Judge visibility and style in actual playback, not by maximizing a contrast metric.
+
+## Follow-along code layout
+
+Confirmed 2026-12-30: prefer the complete current function on one side and its working diagram on the other. Preserve the actual guard, returns, mutation and recursive calls rather than replacing them with summary comments. Use the space for readable code and meaningful execution state; remove low-value explanatory blocks such as a standalone character-one-to-zero label when the assignment and diagram already show that change. The accepted 1280 × 720 preview fit complete functions at 24 px monospaced text with wrapped arguments and four-space indentation. Treat that as a reference, not a requirement to squeeze an arbitrarily long function onto one screen.
