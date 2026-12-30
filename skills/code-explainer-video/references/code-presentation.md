@@ -42,6 +42,10 @@ When a visited mark changes the control flow, reset a previous cycle illustratio
 
 For component counting, distinguish discoveries from visits. Highlight the outer increment once, keep the counter steady while the helper marks several cells, then show the later scan reading a visited value and skipping that whole branch. Only a new component causes the next increment.
 
+## Explain a diagram before its shorthand
+
+Introduce what each visual group represents before explaining how entries reach it. For hash buckets, a drawer analogy can make the grouping concrete. If the example uses `key % 4`, explain that `%` gives the division remainder and trace a key through the quotient, remainder and destination. Include a key smaller than the divisor when that distinction caused confusion. Label toy routing rules and internal layouts as illustrations, and clarify which bookkeeping the container handles automatically.
+
 ## Leave time to see each mutation
 
 Match meaningful changes to the actual recorded words. When speech compresses steps into “down twice,” make both moves separately discernible and align the second with the end of that phrase. Use the following hold to inspect the resulting mark instead of rushing several changes and leaving an unexplained static frame.
